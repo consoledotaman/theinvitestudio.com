@@ -1,0 +1,18 @@
+[submodule "TheInviteStudio"]
+	path = TheInviteStudio
+	url = https://github.com/consoledotaman/theinvitestudio.git
+[submodule "Blooming Forever"]
+	path = Blooming Forever
+	url = https://github.com/consoledotaman/wedding-blooming-flower.git
+[submodule "Destination"]
+	path = Destination
+	url = https://github.com/consoledotaman/wedding-loud1.git
+[submodule "Indian Fusion"]
+	path = Indian Fusion
+	url = https://github.com/consoledotaman/wedding1.git
+[submodule "Royal Crimson"]
+	path = Royal Crimson
+	url = https://github.com/consoledotaman/wedding-premium.git
+[submodule "theinvitestudio"]
+	path = theinvitestudio
+	url = https://github.com/consoledotaman/theinvitestudio.git
